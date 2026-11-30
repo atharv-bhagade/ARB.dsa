@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0048-rotate-image) |
 ## Math
 |  |
@@ -15,4 +16,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0048-rotate-image) |
+## Two Pointers
+|  |
+| ------- |
+| [0031-next-permutation](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0031-next-permutation) |
 <!---LeetCode Topics End-->
