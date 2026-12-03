@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0039-combination-sum) |
 | [0048-rotate-image](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0051-n-queens) |
+| [1781-check-if-two-string-arrays-are-equivalent](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1781-check-if-two-string-arrays-are-equivalent) |
 | [1950-sign-of-the-product-of-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1950-sign-of-the-product-of-an-array) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2163-kth-distinct-string-in-an-array) |
 ## Math
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1781-check-if-two-string-arrays-are-equivalent](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1781-check-if-two-string-arrays-are-equivalent) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2163-kth-distinct-string-in-an-array) |
 ## Counting
 |  |
