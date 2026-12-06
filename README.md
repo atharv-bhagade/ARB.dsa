@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0031-next-permutation) |
+| [0528-swapping-nodes-in-a-linked-list](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0528-swapping-nodes-in-a-linked-list) |
 ## Hash Table
 |  |
 | ------- |
@@ -84,4 +85,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0053-maximum-subarray) |
+## Linked List
+|  |
+| ------- |
+| [0528-swapping-nodes-in-a-linked-list](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0528-swapping-nodes-in-a-linked-list) |
 <!---LeetCode Topics End-->
