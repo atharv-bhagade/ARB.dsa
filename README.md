@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0031-next-permutation) |
 | [0039-combination-sum](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0039-combination-sum) |
+| [0042-trapping-rain-water](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0053-maximum-subarray) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0042-trapping-rain-water) |
 | [0528-swapping-nodes-in-a-linked-list](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0528-swapping-nodes-in-a-linked-list) |
 ## Hash Table
 |  |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0042-trapping-rain-water) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
@@ -91,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0053-maximum-subarray) |
 ## Linked List
 |  |
@@ -100,4 +104,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
