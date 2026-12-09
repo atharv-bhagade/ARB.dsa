@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0053-maximum-subarray) |
 | [0059-spiral-matrix-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0059-spiral-matrix-ii) |
+| [0090-subsets-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0090-subsets-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [1781-check-if-two-string-arrays-are-equivalent](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1781-check-if-two-string-arrays-are-equivalent) |
 | [1950-sign-of-the-product-of-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1950-sign-of-the-product-of-an-array) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0051-n-queens) |
+| [0090-subsets-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0090-subsets-ii) |
 ## Algorithm X
 |  |
 | ------- |
@@ -108,4 +110,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0042-trapping-rain-water) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0090-subsets-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
