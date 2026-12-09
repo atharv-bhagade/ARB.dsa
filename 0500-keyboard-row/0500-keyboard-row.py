@@ -6,7 +6,8 @@ class Solution:
         answer = []
 
         for i in words:
-            if (set(i.lower()).issubset(set1) or set(i.lower()).issubset(set2) or set(i.lower()).issubset(set3)):
+            x = set(i.lower())
+            if (x.issubset(set1) or x.issubset(set2) or x.issubset(set3)):
                 answer.append(i)
         return answer
 
