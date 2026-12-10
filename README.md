@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0048-rotate-image) |
 | [0319-bulb-switcher](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0319-bulb-switcher) |
+| [0670-maximum-swap](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0670-maximum-swap) |
 | [1950-sign-of-the-product-of-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1950-sign-of-the-product-of-an-array) |
 | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 ## Matrix
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0011-container-with-most-water) |
 | [0376-wiggle-subsequence](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0376-wiggle-subsequence) |
 | [0605-can-place-flowers](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0605-can-place-flowers) |
+| [0670-maximum-swap](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0670-maximum-swap) |
 | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 ## Stack
 |  |
