@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0528-swapping-nodes-in-a-linked-list](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0528-swapping-nodes-in-a-linked-list) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0961-long-pressed-name](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0961-long-pressed-name) |
+| [4177-reverse-string-prefix](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4177-reverse-string-prefix) |
 ## Hash Table
 |  |
 | ------- |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2163-kth-distinct-string-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3617-find-the-original-typed-string-i](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3617-find-the-original-typed-string-i) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [4177-reverse-string-prefix](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4177-reverse-string-prefix) |
 ## Counting
 |  |
 | ------- |
