@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0042-trapping-rain-water) |
 | [0528-swapping-nodes-in-a-linked-list](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0528-swapping-nodes-in-a-linked-list) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0961-long-pressed-name](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0961-long-pressed-name) |
 ## Hash Table
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0521-longest-uncommon-subsequence-i](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0920-uncommon-words-from-two-sentences](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0920-uncommon-words-from-two-sentences) |
+| [0961-long-pressed-name](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0961-long-pressed-name) |
 | [1781-check-if-two-string-arrays-are-equivalent](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1781-check-if-two-string-arrays-are-equivalent) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3617-find-the-original-typed-string-i](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3617-find-the-original-typed-string-i) |
