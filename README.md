@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0920-uncommon-words-from-two-sentences](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0920-uncommon-words-from-two-sentences) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2388-replace-elements-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2388-replace-elements-in-an-array) |
+| [4186-count-residue-prefixes](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4186-count-residue-prefixes) |
 ## String
 |  |
 | ------- |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3617-find-the-original-typed-string-i](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3617-find-the-original-typed-string-i) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4177-reverse-string-prefix](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4177-reverse-string-prefix) |
+| [4186-count-residue-prefixes](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4186-count-residue-prefixes) |
 ## Counting
 |  |
 | ------- |
