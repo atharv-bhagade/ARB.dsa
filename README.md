@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0500-keyboard-row) |
 | [0503-next-greater-element-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0503-next-greater-element-ii) |
 | [0605-can-place-flowers](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0605-can-place-flowers) |
+| [1627-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1627-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [1781-check-if-two-string-arrays-are-equivalent](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1781-check-if-two-string-arrays-are-equivalent) |
 | [1950-sign-of-the-product-of-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1950-sign-of-the-product-of-an-array) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2163-kth-distinct-string-in-an-array) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0059-spiral-matrix-ii) |
+| [1627-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1627-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [2388-replace-elements-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2388-replace-elements-in-an-array) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Divide and Conquer
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0319-bulb-switcher) |
+| [1627-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1627-last-moment-before-all-ants-fall-out-of-a-plank) |
 ## Tree
 |  |
 | ------- |
