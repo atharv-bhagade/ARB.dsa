@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1950-sign-of-the-product-of-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1950-sign-of-the-product-of-an-array) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2388-replace-elements-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2388-replace-elements-in-an-array) |
+| [3311-ant-on-the-boundary](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3311-ant-on-the-boundary) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Math
 |  |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0059-spiral-matrix-ii) |
 | [1627-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1627-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [2388-replace-elements-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2388-replace-elements-in-an-array) |
+| [3311-ant-on-the-boundary](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3311-ant-on-the-boundary) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Divide and Conquer
 |  |
@@ -197,4 +199,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0104-maximum-depth-of-binary-tree) |
+## Prefix Sum
+|  |
+| ------- |
+| [3311-ant-on-the-boundary](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3311-ant-on-the-boundary) |
 <!---LeetCode Topics End-->
