@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0503-next-greater-element-ii) |
 | [0605-can-place-flowers](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0605-can-place-flowers) |
 | [0636-exclusive-time-of-functions](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0636-exclusive-time-of-functions) |
+| [0739-daily-temperatures](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0739-daily-temperatures) |
 | [0907-koko-eating-bananas](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0907-koko-eating-bananas) |
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1056-capacity-to-ship-packages-within-d-days) |
 | [1570-final-prices-with-a-special-discount-in-a-shop](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1570-final-prices-with-a-special-discount-in-a-shop) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0503-next-greater-element-ii) |
 | [0636-exclusive-time-of-functions](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0636-exclusive-time-of-functions) |
+| [0739-daily-temperatures](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0739-daily-temperatures) |
 | [0775-n-ary-tree-preorder-traversal](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0775-n-ary-tree-preorder-traversal) |
 | [0776-n-ary-tree-postorder-traversal](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0776-n-ary-tree-postorder-traversal) |
 | [1570-final-prices-with-a-special-discount-in-a-shop](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1570-final-prices-with-a-special-discount-in-a-shop) |
@@ -173,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0739-daily-temperatures) |
 | [1570-final-prices-with-a-special-discount-in-a-shop](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1570-final-prices-with-a-special-discount-in-a-shop) |
 ## Bit Manipulation
 |  |
