@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0500-keyboard-row) |
 | [0503-next-greater-element-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0503-next-greater-element-ii) |
 | [0605-can-place-flowers](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0605-can-place-flowers) |
+| [0907-koko-eating-bananas](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0907-koko-eating-bananas) |
 | [1627-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1627-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [1781-check-if-two-string-arrays-are-equivalent](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1781-check-if-two-string-arrays-are-equivalent) |
 | [1950-sign-of-the-product-of-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1950-sign-of-the-product-of-an-array) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0907-koko-eating-bananas](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0907-koko-eating-bananas) |
 ## Monotonic Stack
 |  |
 | ------- |
