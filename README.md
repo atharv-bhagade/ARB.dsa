@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1570-final-prices-with-a-special-discount-in-a-shop](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1570-final-prices-with-a-special-discount-in-a-shop) |
 | [1627-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1627-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [1781-check-if-two-string-arrays-are-equivalent](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1781-check-if-two-string-arrays-are-equivalent) |
+| [1802-number-of-students-unable-to-eat-lunch](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1802-number-of-students-unable-to-eat-lunch) |
 | [1950-sign-of-the-product-of-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1950-sign-of-the-product-of-an-array) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2388-replace-elements-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2388-replace-elements-in-an-array) |
@@ -140,12 +141,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0775-n-ary-tree-preorder-traversal](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0775-n-ary-tree-preorder-traversal) |
 | [0776-n-ary-tree-postorder-traversal](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0776-n-ary-tree-postorder-traversal) |
 | [1570-final-prices-with-a-special-discount-in-a-shop](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1570-final-prices-with-a-special-discount-in-a-shop) |
+| [1802-number-of-students-unable-to-eat-lunch](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1802-number-of-students-unable-to-eat-lunch) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0059-spiral-matrix-ii) |
 | [1627-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1627-last-moment-before-all-ants-fall-out-of-a-plank) |
+| [1802-number-of-students-unable-to-eat-lunch](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1802-number-of-students-unable-to-eat-lunch) |
 | [2388-replace-elements-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2388-replace-elements-in-an-array) |
 | [3311-ant-on-the-boundary](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3311-ant-on-the-boundary) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3860-resulting-string-after-adjacent-removals) |
@@ -240,4 +243,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0084-largest-rectangle-in-histogram) |
+## Queue
+|  |
+| ------- |
+| [1802-number-of-students-unable-to-eat-lunch](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1802-number-of-students-unable-to-eat-lunch) |
 <!---LeetCode Topics End-->
