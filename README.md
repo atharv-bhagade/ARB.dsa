@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2388-replace-elements-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2388-replace-elements-in-an-array) |
 | [3311-ant-on-the-boundary](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3311-ant-on-the-boundary) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 ## Math
 |  |
 | ------- |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1950-sign-of-the-product-of-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1950-sign-of-the-product-of-an-array) |
 | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 ## Matrix
 |  |
 | ------- |
