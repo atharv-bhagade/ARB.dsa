@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0920-uncommon-words-from-two-sentences](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0920-uncommon-words-from-two-sentences) |
 | [0961-long-pressed-name](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0961-long-pressed-name) |
+| [1667-find-kth-bit-in-nth-binary-string](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1667-find-kth-bit-in-nth-binary-string) |
 | [1781-check-if-two-string-arrays-are-equivalent](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1781-check-if-two-string-arrays-are-equivalent) |
 | [1954-replace-all-digits-with-characters](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1954-replace-all-digits-with-characters) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2163-kth-distinct-string-in-an-array) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0059-spiral-matrix-ii) |
 | [1627-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1627-last-moment-before-all-ants-fall-out-of-a-plank) |
+| [1667-find-kth-bit-in-nth-binary-string](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1667-find-kth-bit-in-nth-binary-string) |
 | [1802-number-of-students-unable-to-eat-lunch](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1802-number-of-students-unable-to-eat-lunch) |
 | [2388-replace-elements-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2388-replace-elements-in-an-array) |
 | [3311-ant-on-the-boundary](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3311-ant-on-the-boundary) |
@@ -249,4 +251,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1802-number-of-students-unable-to-eat-lunch](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1802-number-of-students-unable-to-eat-lunch) |
+## Recursion
+|  |
+| ------- |
+| [1667-find-kth-bit-in-nth-binary-string](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1667-find-kth-bit-in-nth-binary-string) |
 <!---LeetCode Topics End-->
