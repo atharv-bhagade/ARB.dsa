@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0048-rotate-image) |
+| [0089-gray-code](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0089-gray-code) |
 | [0319-bulb-switcher](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0319-bulb-switcher) |
 | [0670-maximum-swap](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0670-maximum-swap) |
 | [1610-xor-operation-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1610-xor-operation-in-an-array) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0051-n-queens) |
+| [0089-gray-code](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0090-subsets-ii) |
 ## Algorithm X
 |  |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0089-gray-code](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0090-subsets-ii) |
 | [0260-single-number-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0260-single-number-iii) |
 | [1610-xor-operation-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1610-xor-operation-in-an-array) |
