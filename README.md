@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0128-longest-consecutive-sequence) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0260-single-number-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0260-single-number-iii) |
+| [0287-find-the-duplicate-number](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0287-find-the-duplicate-number) |
 | [0334-increasing-triplet-subsequence](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0334-increasing-triplet-subsequence) |
 | [0376-wiggle-subsequence](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0376-wiggle-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0410-split-array-largest-sum) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0042-trapping-rain-water) |
+| [0287-find-the-duplicate-number](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0287-find-the-duplicate-number) |
 | [0528-swapping-nodes-in-a-linked-list](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0528-swapping-nodes-in-a-linked-list) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0961-long-pressed-name](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0961-long-pressed-name) |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0287-find-the-duplicate-number](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0287-find-the-duplicate-number) |
 | [0410-split-array-largest-sum](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0410-split-array-largest-sum) |
 | [0907-koko-eating-bananas](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0907-koko-eating-bananas) |
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1056-capacity-to-ship-packages-within-d-days) |
@@ -204,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0090-subsets-ii) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0260-single-number-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0260-single-number-iii) |
+| [0287-find-the-duplicate-number](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0287-find-the-duplicate-number) |
 | [0371-sum-of-two-integers](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0371-sum-of-two-integers) |
 | [1610-xor-operation-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1610-xor-operation-in-an-array) |
 ## Brainteaser
@@ -270,4 +274,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1667-find-kth-bit-in-nth-binary-string](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1667-find-kth-bit-in-nth-binary-string) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
