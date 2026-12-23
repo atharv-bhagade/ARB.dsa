@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0089-gray-code](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0090-subsets-ii) |
+| [0201-bitwise-and-of-numbers-range](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0260-single-number-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0260-single-number-iii) |
 | [0371-sum-of-two-integers](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0371-sum-of-two-integers) |
 | [1610-xor-operation-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1610-xor-operation-in-an-array) |
