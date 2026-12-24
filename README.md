@@ -231,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0775-n-ary-tree-preorder-traversal](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0775-n-ary-tree-preorder-traversal) |
 | [0776-n-ary-tree-postorder-traversal](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0776-n-ary-tree-postorder-traversal) |
 | [0904-leaf-similar-trees](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0904-leaf-similar-trees) |
+| [0975-range-sum-of-bst](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0975-range-sum-of-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0775-n-ary-tree-preorder-traversal](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0775-n-ary-tree-preorder-traversal) |
 | [0776-n-ary-tree-postorder-traversal](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0776-n-ary-tree-postorder-traversal) |
 | [0904-leaf-similar-trees](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0904-leaf-similar-trees) |
+| [0975-range-sum-of-bst](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0975-range-sum-of-bst) |
 ## Binary Tree
 |  |
 | ------- |
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0145-binary-tree-postorder-traversal) |
 | [0617-merge-two-binary-trees](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0617-merge-two-binary-trees) |
 | [0904-leaf-similar-trees](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0904-leaf-similar-trees) |
+| [0975-range-sum-of-bst](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0975-range-sum-of-bst) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -309,4 +312,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0386-lexicographical-numbers](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0386-lexicographical-numbers) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0975-range-sum-of-bst](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0975-range-sum-of-bst) |
 <!---LeetCode Topics End-->
