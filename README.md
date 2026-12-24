@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0048-rotate-image) |
 | [0089-gray-code](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0089-gray-code) |
+| [0241-different-ways-to-add-parentheses](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0241-different-ways-to-add-parentheses) |
 | [0319-bulb-switcher](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0371-sum-of-two-integers) |
 | [0670-maximum-swap](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0670-maximum-swap) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0006-zigzag-conversion) |
+| [0241-different-ways-to-add-parentheses](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0241-different-ways-to-add-parentheses) |
 | [0500-keyboard-row](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0500-keyboard-row) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0053-maximum-subarray) |
+| [0241-different-ways-to-add-parentheses](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0241-different-ways-to-add-parentheses) |
 | [0376-wiggle-subsequence](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0376-wiggle-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0410-split-array-largest-sum) |
 ## Linked List
@@ -273,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0241-different-ways-to-add-parentheses](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0241-different-ways-to-add-parentheses) |
 | [1667-find-kth-bit-in-nth-binary-string](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1667-find-kth-bit-in-nth-binary-string) |
 ## Pigeonhole Principle
 |  |
@@ -282,4 +286,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0287-find-the-duplicate-number) |
+## Memoization
+|  |
+| ------- |
+| [0241-different-ways-to-add-parentheses](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0241-different-ways-to-add-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0241-different-ways-to-add-parentheses](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0241-different-ways-to-add-parentheses) |
 <!---LeetCode Topics End-->
