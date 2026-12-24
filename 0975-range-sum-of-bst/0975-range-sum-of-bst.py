@@ -16,9 +16,11 @@ class Solution:
             if (x.val >= low and x.val <= high):
                 answer += x.val
             
-            preorder(x.left)
+            if (x.val > low):
+                preorder(x.left)
 
-            preorder(x.right)
+            if (x.val < high):
+                preorder(x.right)
         preorder(root)
         return answer
 
