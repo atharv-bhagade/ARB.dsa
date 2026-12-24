@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0371-sum-of-two-integers) |
 | [0670-maximum-swap](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0670-maximum-swap) |
+| [0767-prime-number-of-set-bits-in-binary-representation](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0767-prime-number-of-set-bits-in-binary-representation) |
 | [1610-xor-operation-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1610-xor-operation-in-an-array) |
 | [1950-sign-of-the-product-of-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1950-sign-of-the-product-of-an-array) |
 | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0287-find-the-duplicate-number) |
 | [0371-sum-of-two-integers](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0371-sum-of-two-integers) |
+| [0767-prime-number-of-set-bits-in-binary-representation](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0767-prime-number-of-set-bits-in-binary-representation) |
 | [1610-xor-operation-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1610-xor-operation-in-an-array) |
 ## Brainteaser
 |  |
@@ -298,4 +300,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0241-different-ways-to-add-parentheses) |
+## Primality Test
+|  |
+| ------- |
+| [0767-prime-number-of-set-bits-in-binary-representation](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0767-prime-number-of-set-bits-in-binary-representation) |
 <!---LeetCode Topics End-->
