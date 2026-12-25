@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0371-sum-of-two-integers) |
 | [0670-maximum-swap](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0670-maximum-swap) |
+| [0672-bulb-switcher-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0672-bulb-switcher-ii) |
 | [0767-prime-number-of-set-bits-in-binary-representation](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0767-prime-number-of-set-bits-in-binary-representation) |
 | [1610-xor-operation-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1610-xor-operation-in-an-array) |
 | [1950-sign-of-the-product-of-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1950-sign-of-the-product-of-an-array) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0287-find-the-duplicate-number) |
 | [0371-sum-of-two-integers](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0371-sum-of-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0672-bulb-switcher-ii) |
 | [0767-prime-number-of-set-bits-in-binary-representation](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0767-prime-number-of-set-bits-in-binary-representation) |
 | [1610-xor-operation-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1610-xor-operation-in-an-array) |
 ## Brainteaser
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0145-binary-tree-postorder-traversal) |
 | [0386-lexicographical-numbers](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0386-lexicographical-numbers) |
 | [0617-merge-two-binary-trees](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0617-merge-two-binary-trees) |
+| [0672-bulb-switcher-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0672-bulb-switcher-ii) |
 | [0775-n-ary-tree-preorder-traversal](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0775-n-ary-tree-preorder-traversal) |
 | [0776-n-ary-tree-postorder-traversal](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0776-n-ary-tree-postorder-traversal) |
 | [0904-leaf-similar-trees](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0904-leaf-similar-trees) |
@@ -262,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0617-merge-two-binary-trees) |
+| [0672-bulb-switcher-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0672-bulb-switcher-ii) |
 ## Prefix Sum
 |  |
 | ------- |
