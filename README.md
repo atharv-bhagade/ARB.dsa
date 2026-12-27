@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
+| [4275-traffic-signal-color](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4275-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4177-reverse-string-prefix](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4177-reverse-string-prefix) |
 | [4186-count-residue-prefixes](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4186-count-residue-prefixes) |
+| [4275-traffic-signal-color](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4275-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3311-ant-on-the-boundary](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3311-ant-on-the-boundary) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4212-toggle-light-bulbs](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4212-toggle-light-bulbs) |
+| [4275-traffic-signal-color](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4275-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
