@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0128-longest-consecutive-sequence) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0189-rotate-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0189-rotate-array) |
 | [0260-single-number-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0287-find-the-duplicate-number) |
 | [0334-increasing-triplet-subsequence](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0334-increasing-triplet-subsequence) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0048-rotate-image) |
 | [0089-gray-code](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0089-gray-code) |
+| [0189-rotate-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0189-rotate-array) |
 | [0241-different-ways-to-add-parentheses](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0241-different-ways-to-add-parentheses) |
 | [0319-bulb-switcher](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0371-sum-of-two-integers) |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0042-trapping-rain-water) |
+| [0189-rotate-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0287-find-the-duplicate-number) |
 | [0528-swapping-nodes-in-a-linked-list](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0528-swapping-nodes-in-a-linked-list) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0557-reverse-words-in-a-string-iii) |
