@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0006-zigzag-conversion](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0006-zigzag-conversion) |
+| [0038-count-and-say](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0038-count-and-say) |
 | [0241-different-ways-to-add-parentheses](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0241-different-ways-to-add-parentheses) |
 | [0500-keyboard-row](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0500-keyboard-row) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0521-longest-uncommon-subsequence-i) |
