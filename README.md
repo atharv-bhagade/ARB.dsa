@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0059-spiral-matrix-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0090-subsets-ii) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0018-4sum) |
+| [0056-merge-intervals](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0056-merge-intervals) |
 | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/atharv-bhagade/ARB.dsa/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
@@ -334,4 +336,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0975-range-sum-of-bst](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0975-range-sum-of-bst) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
