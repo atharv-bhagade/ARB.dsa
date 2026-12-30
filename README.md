@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0189-rotate-array) |
 | [0260-single-number-iii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0287-find-the-duplicate-number) |
+| [0322-coin-change](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0322-coin-change) |
 | [0334-increasing-triplet-subsequence](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0334-increasing-triplet-subsequence) |
 | [0376-wiggle-subsequence](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0376-wiggle-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0410-split-array-largest-sum) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0053-maximum-subarray) |
 | [0241-different-ways-to-add-parentheses](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0241-different-ways-to-add-parentheses) |
+| [0322-coin-change](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0322-coin-change) |
 | [0376-wiggle-subsequence](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0376-wiggle-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0410-split-array-largest-sum) |
 ## Linked List
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0322-coin-change](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0322-coin-change) |
 | [0617-merge-two-binary-trees](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0617-merge-two-binary-trees) |
 | [0672-bulb-switcher-ii](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0672-bulb-switcher-ii) |
 ## Prefix Sum
@@ -341,4 +344,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0056-merge-intervals) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
