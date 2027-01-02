@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0500-keyboard-row) |
 | [0920-uncommon-words-from-two-sentences](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0920-uncommon-words-from-two-sentences) |
+| [1904-second-largest-digit-in-a-string](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1904-second-largest-digit-in-a-string) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2388-replace-elements-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2388-replace-elements-in-an-array) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0961-long-pressed-name](https://github.com/atharv-bhagade/ARB.dsa/tree/master/0961-long-pressed-name) |
 | [1667-find-kth-bit-in-nth-binary-string](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1667-find-kth-bit-in-nth-binary-string) |
 | [1781-check-if-two-string-arrays-are-equivalent](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1781-check-if-two-string-arrays-are-equivalent) |
+| [1904-second-largest-digit-in-a-string](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1904-second-largest-digit-in-a-string) |
 | [1954-replace-all-digits-with-characters](https://github.com/atharv-bhagade/ARB.dsa/tree/master/1954-replace-all-digits-with-characters) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/atharv-bhagade/ARB.dsa/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3617-find-the-original-typed-string-i](https://github.com/atharv-bhagade/ARB.dsa/tree/master/3617-find-the-original-typed-string-i) |
